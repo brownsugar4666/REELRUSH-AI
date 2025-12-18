@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #030014;
+  --color-foreground: #ffffff;
+
+  --color-primary: #8b5cf6;
+  /* Violet 500 */
+  --color-primary-foreground: #ffffff;
+
+  --color-secondary: #3b82f6;
+  /* Blue 500 */
+  --color-secondary-foreground: #ffffff;
+
+  --color-accent: #ec4899;
+  /* Pink 500 */
+  --color-accent-foreground: #ffffff;
+
+  --color-destructive: #ef4444;
+  --color-destructive-foreground: #ffffff;
+
+  --color-muted: #1e1b4b;
+  --color-muted-foreground: #94a3b8;
+
+  --color-border: #2e1065;
+
+  --radius-lg: 0.5rem;
+  --radius-md: 0.3rem;
+  --radius-sm: 0.1rem;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+}
+
+@utility glass {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+}
+
+@utility glow-text {
+  text-shadow: 0 0 20px rgba(139, 92, 246, 0.5);
+}
